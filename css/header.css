@@ -111,11 +111,11 @@
 
 .nav-items.is-open {
   transform: translateY(0);
-  padding-top: 12rem;/*✕印位置、修正用新規追加：11/241沼倉*/
+  padding-top: 12rem;/*✕印位置、修正用新規追加：11/24*/
   visibility: visible;
 }
 
-/*11/24修正:沼倉/のためコメントアウトにした旧コードです。*/
+/*11/24修正/のためコメントアウトにした旧コードです。*/
 
 /*.nav-items {
   position: fixed;
