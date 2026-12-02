@@ -61,7 +61,7 @@
         </div>
       </div>
       <div class="status">
-        <p class="job">看護師/サービス管理責任者</p>
+        <p class="job">看護師 / 管理者</p>
         <div class="staff-name">
           <h2>酒井 沙穂里</h2>
           <h2 class="kana">SAHORI SAKAI</h2>
